@@ -324,7 +324,13 @@
           28
         ]
       ]
-    }
+    },
+    "custom": [
+      {
+        "key": "preprint",
+        "value": "https://doi.org/10.31234/osf.io/26qf3_v1"
+      }
+    ]
   },
   {
     "type": "speech",
@@ -571,7 +577,13 @@
     },
     "collection-number": "60",
     "page": "185-205",
-    "DOI": "10.1108/S0065-283020260000060012"
+    "DOI": "10.1108/S0065-283020260000060012",
+    "custom": [
+      {
+        "key": "preprint",
+        "value": "https://doi.org/10.5281/zenodo.18867770"
+      }
+    ]
   },
   {
     "type": "speech",
@@ -1485,7 +1497,13 @@
           "2023"
         ]
       ]
-    }
+    },
+    "custom": [
+      {
+        "key": "preprint",
+        "value": "https://zenodo.org/records/12573032"
+      }
+    ]
   },
   {
     "id": "Organisciak2021",
@@ -1888,7 +1906,13 @@
     },
     "volume": "50",
     "issue": "2",
-    "page": "434-446"
+    "page": "434-446",
+    "custom": [
+      {
+        "key": "preprint",
+        "value": "https://arxiv.org/abs/2010.14640"
+      }
+    ]
   },
   {
     "id": "Acar2021",
@@ -2133,7 +2157,13 @@
     },
     "volume": "21",
     "issue": "4",
-    "page": "343-358"
+    "page": "343-358",
+    "custom": [
+      {
+        "key": "preprint",
+        "value": "https://doi.org/10.7282/t3-y1bk-wf87"
+      }
+    ]
   },
   {
     "id": "Hu2017",

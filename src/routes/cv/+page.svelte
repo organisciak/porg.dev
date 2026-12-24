@@ -497,7 +497,7 @@ creativity.
 Higher Education, Université du Québec à Montréal, Montreal, Canada.
 (August 2021).
 
-Working with Dr. Pier-Luc de Chantel to develop an API to Open
+Working with Dr. Pier-Luc de Chantal to develop an API to Open
 Creativity Scoring, making that system's scoring methods available to
 use in other tools and websites, such as Qualtrics.
 	`;

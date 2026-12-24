@@ -985,6 +985,35 @@
     "genre": "Conference Presentation",
     "author": [
       {
+        "family": "Organisciak",
+        "given": "P."
+      },
+      {
+        "family": "Acar",
+        "given": "S."
+      },
+      {
+        "family": "Dumas",
+        "given": "D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "MOTES: A System for Measuring Creativity in Children",
+    "container-title": "NAGC Annual Meeting",
+    "publisher": "National Association for Gifted Children",
+    "event-place": "Seattle, Washington"
+  },
+  {
+    "type": "speech",
+    "genre": "Conference Presentation",
+    "author": [
+      {
         "family": "Acar",
         "given": "S."
       },

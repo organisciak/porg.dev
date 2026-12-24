@@ -990,7 +990,13 @@
     },
     "volume": "58",
     "issue": "2",
-    "page": "245-261"
+    "page": "245-261",
+    "custom": [
+      {
+        "key": "Open Access",
+        "value": "https://digital.library.unt.edu/ark:/67531/metadc2376595/"
+      }
+    ]
   },
   {
     "type": "speech",
@@ -1707,7 +1713,13 @@
     },
     "volume": "57",
     "issue": "3",
-    "page": "419-438"
+    "page": "419-438",
+    "custom": [
+      {
+        "key": "Open Access",
+        "value": "https://digital.library.unt.edu/ark:/67531/metadc2201621/"
+      }
+    ]
   },
   {
     "id": "Pares2023",
@@ -1986,7 +1998,13 @@
     },
     "volume": "73",
     "issue": "2",
-    "page": "317-332"
+    "page": "317-332",
+    "custom": [
+      {
+        "key": "Open Access",
+        "value": "http://hdl.handle.net/2142/110098"
+      }
+    ]
   },
   {
     "id": "Dumas2021",

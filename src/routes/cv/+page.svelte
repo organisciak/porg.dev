@@ -287,7 +287,8 @@
 
 ### Capstone, Committee Chair
 
--   Michele Newman. \"A Taxonomy of Game Mechanics\" (2022)
+-   Michele Newman. \"Developing a Definition and Taxonomy of
+    Game Mechanics\" (2022)
 
 -   Sarah Beals. \"Crowdsourced Data and Visualizing Theme Park Wait
     Times\" (2020)
@@ -361,12 +362,12 @@ of Teaching and Learning, Denver, CO, NF. (August 1, 2017 - December 31,
 
 ## University Service
 
-Committee Member, Open Access Fund. (June 2021 - Present).
+Committee Member, Open Access Fund. (2021 - 2024).
 
 ## Professional Memberships
 
 Association for the Advancement of Artificial Intelligence. (November
-2013 - Present).
+2013 - 2022).
 
 American Society for Information Science and Technology. (2011 -
 Present).
@@ -435,7 +436,7 @@ Association for Information Science and Technology. (2010 - 2019).
 
 Digital Humanities. (2009 - 2021).
 
-WebConf. (November 2018).
+WebConf. (2018 - 2023).
 
 iConference. (September 2017 - October 2017).
 
@@ -444,6 +445,14 @@ Human-Centered Data Science and Social Computing. (October 2, 2017).
 ## Reviewer, Journal Article
 
 *Since 2017*.
+
+- British Journal of Psychology
+
+- Journal of Creative Behavior
+
+- Psychology of Aesthetics, Creativity, and the Arts
+
+- Social Network Analysis and Mining
 
 - Creativity Research Journal (2023-)
 

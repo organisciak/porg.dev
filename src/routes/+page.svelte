@@ -8,6 +8,7 @@
   import SNESColorCard from "$lib/snes/SNESColorCard.svelte";
   import SNESHueHunterCard from "$lib/snes/SNESHueHunterCard.svelte";
   import SNESEtcCard from "$lib/snes/SNESEtcCard.svelte";
+  import SNESProjects from "$lib/snes/SNESProjects.svelte";
   import SNESGitHubActivity from "$lib/snes/SNESGitHubActivity.svelte";
 
   const meta = {
@@ -253,6 +254,9 @@
       <span class="consulting-text">AI & creativity research via</span>
       <a href="mailto:peter@neuristics.org" class="consulting-link">Neuristics</a>
     </div>
+
+    <!-- Newest projects -->
+    <SNESProjects />
 
     <!-- Fun section -->
     <div class="fun-section">

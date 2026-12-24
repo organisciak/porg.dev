@@ -1,5 +1,6 @@
 import type { RequestHandler } from "./$types";
 import posts from "$lib/generated/posts.json";
+import { projects } from "$lib/projects";
 
 const SITE_URL = "https://porg.dev";
 
@@ -15,6 +16,13 @@ export const GET: RequestHandler = async ({ url }) => {
     .map((post) => `- ${post.title}: ${siteUrl}/p/${post.slug}`)
     .join("\n");
 
+  const projectsList = projects
+    .map((project) => {
+      const link = project.try ?? project.writeup ?? project.code ?? "/projects";
+      return `- ${project.title}: ${new URL(link, siteUrl).toString()}\n  ${project.description}`;
+    })
+    .join("\n");
+
   const content = `# porg.dev
 
 > Personal website of Dr. Peter Organisciak - Associate Professor and Department Chair at the University of Denver, researching AI applications in creativity assessment and information science.
@@ -23,6 +31,7 @@ export const GET: RequestHandler = async ({ url }) => {
 
 - Home: ${siteUrl}/
 - CV / Academic Profile: ${siteUrl}/cv
+- Projects: ${siteUrl}/projects
 - Posts: ${siteUrl}/p
 - RSS Feed: ${siteUrl}/rss.xml
 - Full Post Index: ${siteUrl}/llms-full.txt
@@ -33,7 +42,7 @@ ${postsList}
 
 ## Projects & Tools
 
-- Hue Hunter (color game): ${siteUrl}/huehunter
+${projectsList}
 - Open Creativity Scoring: https://openscoring.du.edu
 - Massive Texts Lab: https://github.com/massivetexts
 

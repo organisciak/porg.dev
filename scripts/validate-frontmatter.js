@@ -4,10 +4,14 @@ import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const postsDirectory = path.join(__dirname, "../src/posts");
+const projectsDirectory = path.join(__dirname, "../src/projects");
+const staticDirectory = path.join(__dirname, "../static");
 
 // Schema definition
 const REQUIRED_FIELDS = ["title", "date", "description"];
 const OPTIONAL_FIELDS = ["image", "tags", "keywords", "modified", "updated"];
+const PROJECT_REQUIRED_FIELDS = ["title", "date", "description", "image", "imageAlt"];
+const PROJECT_LINK_FIELDS = ["try", "code", "writeup"];
 
 // Validation helpers
 const isValidDateString = (value) => {
@@ -169,4 +173,55 @@ function validateAllPosts() {
   }
 }
 
+function validateAllProjects() {
+  console.log("Validating project frontmatter...\n");
+
+  const files = fs
+    .readdirSync(projectsDirectory)
+    .filter((file) => file.endsWith(".md") && !file.startsWith("_"));
+  let hasErrors = false;
+
+  for (const filename of files) {
+    const metadata = parseFrontmatter(
+      fs.readFileSync(path.join(projectsDirectory, filename), "utf-8"),
+    );
+    const errors = [];
+
+    if (!metadata) {
+      errors.push("No frontmatter found");
+    } else {
+      for (const field of PROJECT_REQUIRED_FIELDS) {
+        if (!metadata[field]) errors.push(`Missing required field: ${field}`);
+      }
+      if (metadata.date && !/^\d{4}-\d{2}-\d{2}$/.test(metadata.date)) {
+        errors.push(`Invalid date format: "${metadata.date}" (expected: YYYY-MM-DD)`);
+      }
+      if (
+        metadata.image?.startsWith("/") &&
+        !fs.existsSync(path.join(staticDirectory, metadata.image))
+      ) {
+        errors.push(`Image not found: static${metadata.image}`);
+      }
+      const links = PROJECT_LINK_FIELDS.filter((field) => metadata[field]);
+      if (links.length === 0) {
+        errors.push(`Needs at least one link: ${PROJECT_LINK_FIELDS.join(", ")}`);
+      }
+      for (const field of links) {
+        if (!isValidUrl(metadata[field])) errors.push(`Invalid ${field} URL: "${metadata[field]}"`);
+      }
+    }
+
+    console.log(`${errors.length ? "❌" : "✅"} ${filename}`);
+    for (const error of errors) console.log(`   ❌ ${error}`);
+    if (errors.length) hasErrors = true;
+  }
+
+  console.log(`\n---\nValidated ${files.length} projects\n`);
+  if (hasErrors) {
+    console.log("❌ Validation failed with errors");
+    process.exit(1);
+  }
+}
+
+validateAllProjects();
 validateAllPosts();

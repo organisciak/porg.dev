@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Hex Wall",
+    "date": "2026-11-22",
+    "description": "A wall of 3D-printed hexagons, each lit by its own LED, that listens to the room and lights up to the music. The web app runs the same patterns in your browser.",
+    "image": "/project-images/hex-wall.webp",
+    "imageAlt": "The hex wall in a dark room, lit with a rainbow spiral",
+    "try": "https://hex-wall.vercel.app",
+    "code": "https://github.com/organisciak/hex-wall",
+    "slug": "hex-wall"
+  },
+  {
+    "title": "Light Cube",
+    "date": "2026-09-17",
+    "description": "A 10 × 10 × 10 cube of LEDs, a thousand in all, that reacts to music. It also plays 3D Snake. You can try a simulator of it in your browser.",
+    "image": "/project-images/light-cube.webp",
+    "imageAlt": "The light cube hanging from a draped ceiling, glowing orange",
+    "try": "https://cube.porg.dev",
+    "code": "https://github.com/organisciak/cube-light",
+    "slug": "light-cube"
+  },
+  {
+    "title": "atmux",
+    "date": "2026-02-08",
+    "description": "Gives each project its own tmux session, set up for working with AI coding agents. It remembers recent projects, and you can see and control all your sessions from one screen.",
+    "image": "/project-images/atmux.webp",
+    "imageAlt": "The atmux browse screen: a list of project sessions beside a preview of one terminal",
+    "code": "https://github.com/organisciak/atmux",
+    "writeup": "/p/atmux",
+    "slug": "atmux"
+  },
+  {
+    "title": "Hue Hunter",
+    "date": "2023-10-28",
+    "description": "A color guessing game. You see a target color and work out how much red, green and blue went into it, or switch to CMYK. There is a daily game and a practice mode.",
+    "image": "/project-images/hue-hunter.webp",
+    "imageAlt": "Hue Hunter practice board, with your color beside the target color",
+    "try": "/huehunter",
+    "code": "https://github.com/organisciak/porg.dev/tree/master/src/lib/huehunter",
+    "slug": "hue-hunter"
+  }
+]

@@ -59,6 +59,8 @@ The `hideStandardHeader` store (`src/lib/stores/headerVisibility.ts`) controls w
     - `pnpm run validate-posts` checks frontmatter fields/format.
     - Playwright tests in `tests/post-meta.spec.js`, `tests/post-schema.spec.js`, `tests/post-markdown.spec.js`, `tests/rss.spec.js`, `tests/llms.spec.js`.
 
+- **Projects** (`/projects`) - The bigger, polished side projects; small browser toys stay on etc.porg.dev. One file per project in `src/projects/<slug>.md` plus an image in `static/project-images/`. The newest three also show on the front page (`src/lib/snes/SNESProjects.svelte`). See `src/routes/projects/README.md`.
+
 ### UI Components
 
 Uses shadcn-style components based on **bits-ui** located in `src/lib/components/ui/`. CSS uses **TailwindCSS** with custom theme variables defined in `tailwind.config.js` and `src/app.postcss`.

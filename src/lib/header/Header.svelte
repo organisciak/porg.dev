@@ -5,6 +5,7 @@
   import {
     faHome,
     faBriefcase,
+    faCubes,
     faNewspaper,
     faSun,
     faMoon,
@@ -37,6 +38,7 @@
   const links: Link[] = [
     { name: "HOME", url: "/", always: true, icon: faHome },
     { name: "CV", url: "/cv", always: true, icon: faBriefcase },
+    { name: "PROJECTS", url: "/projects", always: true, icon: faCubes },
     { name: "POSTS", url: "/p", always: true, icon: faNewspaper },
   ];
 </script>
@@ -401,6 +403,37 @@
     .theme-toggle :global(.toggle-item svg) {
       width: 0.65rem;
       height: 0.65rem;
+    }
+  }
+
+  /* Four links and the theme toggle only just fit on a phone */
+  @media (max-width: 480px) {
+    .site-header {
+      padding-inline: 0.6rem;
+    }
+
+    ul:not(.small) {
+      justify-content: flex-start;
+      gap: 0.45rem;
+    }
+
+    ul:not(.small) a {
+      font-size: 0.5rem;
+      letter-spacing: 0.04em;
+      padding-inline: 0.15rem;
+    }
+
+    :global(html:not(.dark)) .site-header ul:not(.small) a {
+      font-size: 0.65rem;
+      letter-spacing: 0.06em;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .theme-toggle :global(.toggle-item) {
+      min-width: 0;
+      width: 1.5rem;
+      padding: 0;
     }
   }
 

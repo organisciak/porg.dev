@@ -10,6 +10,7 @@ const STATIC_ROUTES = [
   "/cv/",
   "/huehunter/",
   "/p/",
+  "/projects/",
   "/tft/",
   "/rss.xml",
   "/llms.txt",
